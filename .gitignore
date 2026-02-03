@@ -1,0 +1,16 @@
+# Ignorar arquivos de dados (são grandes e gerados dinamicamente)
+data/
+*.zip
+*.csv
+*.xlsx
+
+# Ignorar arquivos de sistema e IDE
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+
+# Ignorar ambientes virtuais Python
+venv/
+env/
+.env
